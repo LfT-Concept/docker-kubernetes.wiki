@@ -1,6 +1,6 @@
 Welcome to the Docker / Kubernetes wiki!
 
-[Docker command references](docker_command_references)
+[Docker command references](Docker Command References)
 
 [Kubernetes command references]
 
