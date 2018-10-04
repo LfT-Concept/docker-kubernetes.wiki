@@ -1,3 +1,5 @@
+### General commands
+
 ``` docker
 docker ps
 ```
@@ -8,10 +10,14 @@ docker logs <container-id>
 ```
 Gets the output from the container (after it has been started)
 
+### Build commands
+
 ``` docker
 docker build -f Dockerfile.dev .
 ```
 To build a container that uses a non default name for the dockerfile
+
+### Run commands
 
 ``` docker
 docker run -p 3000:3000 808a9634cbca
