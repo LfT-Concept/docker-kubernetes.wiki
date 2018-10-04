@@ -1,7 +1,7 @@
 Welcome to the docker-kubernetes wiki!
 
-[Docker command references](Docker-command-references)
+[Docker command reference](Docker-command-reference)
 
 [Docker Compose command reference](Docker-Compose-command-reference)
 
-[Kubernetes command references](Kubernetes-command-references)
+[Kubernetes command reference](Kubernetes-command-reference)
