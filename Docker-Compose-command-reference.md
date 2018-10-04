@@ -1,4 +1,4 @@
-### running Docker Compose
+### running against root docker-compose.yml file
 ``` docker
 docker-compose up
 ```
