@@ -1,11 +1,19 @@
 ``` docker
-docker build
+docker ps
 ```
+List all the containers currently running on the host
 
-docker ps => list all the containers currently running on the host
+``` docker
+docker logs <container-id>
+```
+Gets the output from the container (after it has been started)
 
-docker logs <container-id> => gets the output from the container (after it has been started)
+``` docker
+docker build -f Dockerfile.dev .
+```
+To build a container that uses a non default name for the dockerfile
 
-docker build -f Dockerfile.dev . => to build a container that uses a non default name for the dockerfile
-
-docker run -p 3000:3000 808a9634cbca => to run a container that exposes the port
+``` docker
+docker run -p 3000:3000 808a9634cbca
+```
+To run a container that exposes the port
