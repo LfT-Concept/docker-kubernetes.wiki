@@ -1,4 +1,4 @@
-### Welcome to the docker-kubernetes wiki!
+Welcome to the docker-kubernetes wiki!
 
 [Docker command reference](Docker-command-reference)
 
