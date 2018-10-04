@@ -24,4 +24,9 @@ docker run -p 3000:3000 808a9634cbca
 ```
 To run a container that exposes the port
 
+``` docker
+docker run -p 3001:3000 -v /app/node_modules -v $(pwd):/app 62eb017ea53e
+```
+To run a container that directs back to a folder outside of the container, to allow for automatic updates to code change
+
 [Docker image reference](Docker-image-reference)
