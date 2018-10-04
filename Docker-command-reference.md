@@ -1,4 +1,6 @@
+``` docker
 docker build
+```
 
 docker ps => list all the containers currently running on the host
 
