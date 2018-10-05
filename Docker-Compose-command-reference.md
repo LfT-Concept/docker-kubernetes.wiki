@@ -38,3 +38,27 @@ services:
       - /app/node_modules
       - .:/app
 ```
+
+### example using dev dockerfile
+``` docker
+version: '3'
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "3000:3000"
+    volumes:
+      - /app/node_modules
+      - .:/app
+  tests:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    volumes:
+      - /app/node_modules
+      - .:/app
+    command: ["npm", "run", "test"]
+```
+Running two containers one for exposing the website and one for running the tests
