@@ -58,6 +58,6 @@ To attach to `stdin`, `stdout` and `stderr` of the primary process inside the co
 docker run -it 808a9634cbca // with default command CMD ["npm", "run", "start"]
 docker attach 808a9634cbc sh
 ```
-In the example above, docker attach will attach to stdin`, `stdout` and `stderr` of the `npm`, and not the `sh`
+In the example above, docker attach will attach to `stdin`, `stdout` and `stderr` of the `npm` process, and not `sh`
 
 [Docker image reference](Docker-image-reference)
