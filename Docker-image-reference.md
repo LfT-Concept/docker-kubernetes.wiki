@@ -23,4 +23,4 @@ FROM nginx
 COPY --from=builder /app/build /usr/share/nginx/html
 ```
 
-This creates the build container, and then copies output into the nginx container. Nginx will run by defaulkt so does not need to be referenced, and runs on port 80.
+This creates the build container, and then copies output into the nginx container. Nginx will run by default so does not need to be referenced, and runs on port 80.
