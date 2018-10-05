@@ -1,3 +1,8 @@
+### build against root docker-compose.yml file
+``` docker
+docker-compose build
+```
+
 ### running against root docker-compose.yml file
 ``` docker
 docker-compose up
