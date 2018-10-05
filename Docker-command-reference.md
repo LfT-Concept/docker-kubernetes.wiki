@@ -34,4 +34,9 @@ docker run -p 3001:3000 -v /app/node_modules -v $(pwd):/app 62eb017ea53e
 ```
 To run a container that directs back to a folder outside of the container, to allow for automatic updates to code change
 
+``` docker
+docker run -it 808a9634cbca npm run test
+```
+To run a container that provides stdin/out interaction and overrides the default CMD with a new one. In this case instead of 'npm run start', it will run 'npm run test'
+
 [Docker image reference](Docker-image-reference)
