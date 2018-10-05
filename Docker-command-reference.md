@@ -13,6 +13,11 @@ Gets the output from the container (after it has been started)
 ### Build commands
 
 ``` docker
+docker build .
+```
+To build a standard container 
+
+``` docker
 docker build -f Dockerfile.dev .
 ```
 To build a container that uses a non default name for the dockerfile
