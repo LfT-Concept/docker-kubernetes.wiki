@@ -20,6 +20,7 @@ services:
       - /app/node_modules
       - .:/app
 ```
+This makes use of the installed npm files, but uses the local source for app files. This means that changes can be made direct on the files, and are replicated direct into the running container instance. Not copied, but just referenced.
 
 ### example using dev dockerfile
 ``` docker
