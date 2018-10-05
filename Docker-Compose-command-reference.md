@@ -39,7 +39,7 @@ services:
       - .:/app
 ```
 
-### example using dev dockerfile
+### example running two containers and overriding start command on second one
 ``` docker
 version: '3'
 services:
