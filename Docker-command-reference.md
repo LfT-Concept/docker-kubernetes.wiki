@@ -49,11 +49,15 @@ To re-use an existing container that provides stdin/out interaction and run a se
 ```
 docker attach 808a9634cbca
 ```
-To attach to a running container
+To attach to `stdin`, `stdout` and `stderr` of the primary process inside the container.
 > Note that command attaches to the primary process only, running inside the container. In the example above, docker attach will attach to ```sh``` process
 
+
+
+``` docker
+docker run -it 808a9634cbca // with default command CMD ["npm", "run", "start"]
+docker attach 808a9634cbc sh
 ```
-docker attach 808a9634cbc 
-```
+In the example above, docker attach will attach to stdin`, `stdout` and `stderr` of the `npm`, and not the `sh`
 
 [Docker image reference](Docker-image-reference)
