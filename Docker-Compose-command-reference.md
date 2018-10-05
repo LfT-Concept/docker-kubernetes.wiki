@@ -1,3 +1,5 @@
+Docker Compose lets you run more complex docker commands from a pre-defined set-up. That is you can create your complex commands in a yml syntax that docker-compose understands and interprets to run your docker request. Rather than typing long docker commands every time yourself.
+
 ### build against root docker-compose.yml file
 ``` docker
 docker-compose build
