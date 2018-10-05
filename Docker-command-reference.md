@@ -42,13 +42,18 @@ To run a container that provides stdin/out interaction and overrides the default
 ``` docker
 docker exec -it 808a9634cbca npm run test
 ```
-To re-use an existing container that provides stdin/out interaction and run a second command. ** Not recommended: suggest using a second service in docker-compose 
+To re-use an existing container that provides stdin/out interaction and run a second command.
+> Not recommended: suggest using a second service in docker-compose 
 
 ### Attach commands
 ```
 docker attach 808a9634cbca
 ```
 To attach to a running container
-> Note that command attaches to the primary process only, running inside the container. In the above scenario docker attach will attach to ```sh``` process.
+> Note that command attaches to the primary process only, running inside the container. In the example above, docker attach will attach to ```sh``` process
+
+```
+docker attach 808a9634cbc 
+```
 
 [Docker image reference](Docker-image-reference)
