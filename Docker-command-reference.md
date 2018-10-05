@@ -53,7 +53,6 @@ To attach to `stdin`, `stdout` and `stderr` of the primary process inside the co
 > Note that command attaches to the primary process only, running inside the container. In the example above, docker attach will attach to ```sh``` process
 
 
-
 ``` docker
 docker run -it 808a9634cbca // with default command CMD ["npm", "run", "start"]
 docker attach 808a9634cbc sh
