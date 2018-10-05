@@ -42,6 +42,6 @@ To run a container that provides stdin/out interaction and overrides the default
 ``` docker
 docker exec -it 808a9634cbca npm run test
 ```
-To re-use an existing container that provides stdin/out interaction and run a second command.
+To re-use an existing container that provides stdin/out interaction and run a second command. ** Not recommended: suggest using a second service in docker-compose 
 
 [Docker image reference](Docker-image-reference)
